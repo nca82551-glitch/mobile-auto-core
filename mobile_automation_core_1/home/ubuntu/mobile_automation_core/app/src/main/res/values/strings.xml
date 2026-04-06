@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Mobile Automation Core</string>
+    <string name="accessibility_service_description">Dịch vụ hỗ trợ tự động hóa thao tác người dùng cho mục đích cá nhân.</string>
+</resources>
